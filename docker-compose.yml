@@ -1,0 +1,11 @@
+services:
+  sdlc-supervisor:
+    build: .
+    image: langgraph-sdlc-supervisor-demo:latest
+    container_name: sdlc-supervisor-demo
+    stdin_open: true
+    tty: true
+    environment:
+      - LM_STUDIO_BASE_URL=http://host.docker.internal:1234/v1
+      - LM_STUDIO_API_KEY=lm-studio
+      - LM_STUDIO_MODEL=qwen3.5-4b

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-sdlc-supervisor-demo"
+version = "0.1.0"
+description = "Supervisor-agent delegation demo with Architect, UI, Developer, and QA specialists"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=1.3.4",
+  "langchain-openai>=1.2.2",
+  "langchain-core>=1.4.1",
+  "langgraph>=1.2.4",
+  "langgraph-supervisor>=0.0.31",
+  "python-dotenv>=1.2.2",
+  "rich>=15.0.0"
+]
+
+[project.scripts]
+sdlc-supervisor = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["agents", "src"]
