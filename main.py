@@ -15,7 +15,7 @@
 #   main.py           ← this file (entry point)
 #
 # LLM Backend: LM Studio (OpenAI-compatible local server)
-# Endpoint   : http://192.168.68.108:1234/v1
+# Endpoint   : http://192.168.68.110:1234/v1
 # ============================================================
 
 import argparse
@@ -66,9 +66,9 @@ console = Console()
 # ─────────────────────────────────────────────────────────────
 # LM Studio Model Configuration
 # ─────────────────────────────────────────────────────────────
-LM_STUDIO_BASE_URL = os.getenv("LM_STUDIO_BASE_URL", "http://127.0.0.1:1234/v1")
-LM_STUDIO_API_KEY = os.getenv("LM_STUDIO_API_KEY", "lm-studio")
-LM_STUDIO_MODEL = os.getenv("LM_STUDIO_MODEL", "qwen3.5-4b")
+LM_STUDIO_BASE_URL = os.getenv("LM_STUDIO_BASE_URL", "http://192.168.68.110:1234/v1")
+LM_STUDIO_API_KEY = os.getenv("LM_STUDIO_API_KEY", "not-needed")
+LM_STUDIO_MODEL = os.getenv("LM_STUDIO_MODEL", "Qwen3.6-35B-A3B-UD-MLX-4bit")
 
 # Shared demo file — every worker reads this via read_demo_file tool
 DEMO_FILE = Path(__file__).resolve().parent / "src" / "demo.py"

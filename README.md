@@ -1,4 +1,6 @@
-# LangGraph SDLC Supervisor Demo
+# SDLC Supervisor Agent Demo
+
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 A practical multi-agent demo where one Supervisor delegates each request to exactly one specialist:
 
@@ -60,8 +62,8 @@ Build and run:
 ```bash
 docker build -t langgraph-sdlc-supervisor-demo .
 docker run --rm -it \
-  -e LM_STUDIO_BASE_URL=http://host.docker.internal:1234/v1 \
-  -e LM_STUDIO_API_KEY=lm-studio \
+  -e LM_STUDIO_BASE_URL=http://192.168.68.110:1234/v1 \
+  -e LM_STUDIO_API_KEY= \
   -e LM_STUDIO_MODEL=qwen3.5-4b \
   langgraph-sdlc-supervisor-demo
 ```
@@ -106,9 +108,9 @@ sdlc-supervisor
 
 ### Docker cannot reach LM Studio
 
-Use host.docker.internal in the container environment variable:
+Use the network endpoint in the container environment variable:
 
-- LM_STUDIO_BASE_URL=http://host.docker.internal:1234/v1
+- LM_STUDIO_BASE_URL=http://192.168.68.110:1234/v1
 
 ## Project Structure
 
@@ -118,7 +120,6 @@ Use host.docker.internal in the container environment variable:
 
 ## License
 
-Choose a license before publishing, recommended options:
+This project is licensed under the [Apache License 2.0](LICENSE).
 
-- MIT for maximum adoption
-- Apache-2.0 for explicit patent grant
+Copyright 2026 rkfshakti

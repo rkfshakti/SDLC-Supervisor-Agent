@@ -1,0 +1,2 @@
+[console_scripts]
+sdlc-supervisor = main:main
